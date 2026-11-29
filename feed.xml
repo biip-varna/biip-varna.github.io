@@ -8,13 +8,28 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
       <title>Bulgarian Institute for International Politics</title>
       <link>https://biip-varna.github.io/</link>
     </image>
+
+    <item>
+      <title>No Consulate Required</title>
+      <link>https://biip-varna.github.io/articles/no-consulate-required.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/no-consulate-required.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Drizan Shala</dc:creator>
+      <description>Republished with permission from Kosovo Dispatch: Russia's services have killed in Europe on state-issued cover identities. Serbia has put its seal on one and waived the visa.</description>
+      <category>Serbia</category>
+      <category>Balkans</category>
+      <category>Russia</category>
+      <category>EU</category>
+      <category>Security</category>
+      <category>Hybrid</category>
+    </item>
 
     <item>
       <title>Bulgaria's Energy Security Needs a Financial Test</title>
