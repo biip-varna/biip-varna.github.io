@@ -567,6 +567,8 @@
     var html =
       '<div class="share-bar">' +
         '<span class="share-label">' + label + '</span>' +
+        '<button type="button" class="share-btn share-copy" data-copied="' + (lang === 'en' ? 'Copied ✓' : 'Копирано ✓') + '">' +
+           (lang === 'en' ? 'Copy link' : 'Копирай връзката') + '</button>' +
         '<a href="https://www.linkedin.com/sharing/share-offsite/?url=' + url + '" ' +
            'target="_blank" rel="noopener noreferrer" class="share-btn share-linkedin" ' +
            'aria-label="Share on LinkedIn">LinkedIn</a>' +
@@ -594,6 +596,29 @@
       backLink.insertAdjacentHTML('beforebegin', html);
     } else {
       article.insertAdjacentHTML('afterend', html);
+    }
+
+    var copyBtn = document.querySelector('.share-copy');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function() {
+        var link = window.location.origin + window.location.pathname;
+        var original = copyBtn.textContent;
+        function done() {
+          copyBtn.textContent = copyBtn.getAttribute('data-copied');
+          setTimeout(function() { copyBtn.textContent = original; }, 2000);
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = link; ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); done(); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(link).then(done, fallback);
+        } else { fallback(); }
+      });
     }
   }
 

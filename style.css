@@ -916,6 +916,7 @@ a.region-card:hover {
 .share-facebook  { background: #1877f2; }
 .share-telegram  { background: #26a5e4; }
 .share-whatsapp  { background: #25d366; }
+.share-copy      { background: #0057B7; border: 0; cursor: pointer; font-family: inherit; line-height: inherit; }
 
 
 /* ── Reading Progress Bar ────────────────────────────────────────── */
