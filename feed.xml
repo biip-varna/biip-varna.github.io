@@ -8,13 +8,27 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
       <title>Bulgarian Institute for International Politics</title>
       <link>https://biip-varna.github.io/</link>
     </image>
+
+    <item>
+      <title>Who Has a Place in Peace? Anti-Turkish Hostility in Montenegro</title>
+      <link>https://biip-varna.github.io/articles/montenegro-anti-turkish-hostility-peace.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/montenegro-anti-turkish-hostility-peace.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Evelina Soukou</dc:creator>
+      <description>“No Turk will walk through the city.” The slogan repeated by Podgorica municipal councillor Goran Milić alongside protesters sounded more like an order than an expression of outrage. But who had entrusted the crowd with control over the streets? In October 2025, anti-Turkish mobilisations brought a longstanding dispute over Montenegro's identity into everyday security.</description>
+      <category>Montenegro</category>
+      <category>Türkiye</category>
+      <category>Balkans</category>
+      <category>Minorities</category>
+      <category>Democracy</category>
+    </item>
 
     <item>
       <title>No Consulate Required</title>
