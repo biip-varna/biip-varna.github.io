@@ -598,8 +598,16 @@
       article.insertAdjacentHTML('afterend', html);
     }
 
-    var copyBtn = document.querySelector('.share-copy');
-    if (copyBtn) {
+    // Top-of-article copy button (after the "Published on" line)
+    var meta = article.querySelector('p[style*="#888"]');
+    if (meta) {
+      meta.insertAdjacentHTML('afterend',
+        '<p class="no-print" style="margin:0 0 1em 0;">' +
+        '<button type="button" class="share-btn share-copy" data-copied="' + (lang === 'en' ? 'Copied ✓' : 'Копирано ✓') + '">' +
+        (lang === 'en' ? 'Copy link' : 'Копирай връзката') + '</button></p>');
+    }
+
+    document.querySelectorAll('.share-copy').forEach(function(copyBtn) {
       copyBtn.addEventListener('click', function() {
         var link = window.location.origin + window.location.pathname;
         var original = copyBtn.textContent;
@@ -619,7 +627,7 @@
           navigator.clipboard.writeText(link).then(done, fallback);
         } else { fallback(); }
       });
-    }
+    });
   }
 
 
