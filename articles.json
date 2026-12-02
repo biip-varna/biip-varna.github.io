@@ -1082,5 +1082,22 @@
       "democracy"
     ],
     "readTime": 11
+  },
+  {
+    "file": "articles/madison-carrino-women-security-wartime-rhetoric.html",
+    "title": "Women, Security, and Wartime Rhetoric: Madison Carrino on Russia’s Invasion of Ukraine",
+    "desc": "Interview with Madison Carrino, a recent Rutgers University graduate in political science, on how the security threat, not gender expectations, shaped female leaders’ rhetoric in the first year of Russia’s invasion of Ukraine.",
+    "author": "Madison Carrino",
+    "date": "2026-12-02",
+    "lang": "en",
+    "img": "article images/Carrino.jpg",
+    "tags": [
+      "russia",
+      "nato",
+      "security",
+      "balkans",
+      "bulgaria"
+    ],
+    "readTime": 8
   }
 ]
