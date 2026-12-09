@@ -478,15 +478,26 @@
     }
     if (!current || !current.tags || !current.tags.length) return;
 
+    // Articles by the same author(s) come first, then articles with the most shared tags
+    function authorNames(art) {
+      return (art.author || '').split(';').map(function(n){ return n.trim().toLowerCase(); }).filter(Boolean);
+    }
+    var currentAuthors = authorNames(current);
+    function sameAuthor(art) {
+      return authorNames(art).some(function(n){ return currentAuthors.indexOf(n) !== -1; });
+    }
+
     var related = ARTICLES.filter(function(a) {
       var fname = a.file.split('/').pop();
       if (fname === file) return false;
       if (a.lang !== lang) return false;
+      if (sameAuthor(a)) return true;
       return a.tags && a.tags.some(function(t){ return current.tags.indexOf(t) !== -1; });
     }).map(function(a) {
-      var overlap = a.tags.filter(function(t){ return current.tags.indexOf(t) !== -1; }).length;
-      return { article: a, overlap: overlap };
+      var overlap = (a.tags || []).filter(function(t){ return current.tags.indexOf(t) !== -1; }).length;
+      return { article: a, overlap: overlap, mine: sameAuthor(a) ? 1 : 0 };
     }).sort(function(x, y) {
+      if (y.mine !== x.mine) return y.mine - x.mine;
       if (y.overlap !== x.overlap) return y.overlap - x.overlap;
       return (y.article.date || '').localeCompare(x.article.date || '');
     }).slice(0, 3).map(function(entry){ return entry.article; });
