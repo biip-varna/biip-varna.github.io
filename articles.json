@@ -1100,5 +1100,24 @@
       "transatlantic"
     ],
     "readTime": 8
+  },
+  {
+    "file": "articles/metamorphosis-serbia-cognitive-warfare-kosovo.html",
+    "title": "The Metamorphosis of Serbia’s Cognitive Warfare Against Kosovo",
+    "desc": "In international relations, the battle is not only to change reality, but also to shape how it is perceived. A state can change its image without changing its policy and, in doing so, gain greater scope to achieve objectives that previously met with international resistance.",
+    "author": "Dr. Gurakuç Kuçi",
+    "date": "2026-12-09",
+    "lang": "en",
+    "img": "article images/Cognitive-warfare-Serbia-Kosovo.jpg",
+    "tags": [
+      "kosovo",
+      "serbia",
+      "balkans",
+      "security",
+      "hybrid",
+      "disinformation",
+      "eu"
+    ],
+    "readTime": 8
   }
 ]
