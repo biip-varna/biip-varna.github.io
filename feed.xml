@@ -8,13 +8,27 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
       <title>Bulgarian Institute for International Politics</title>
       <link>https://biip-varna.github.io/</link>
     </image>
+
+    <item>
+      <title>Türkiye and European Defence: Between Strategic Necessity and Institutional Constraints</title>
+      <link>https://biip-varna.github.io/articles/turkiye-european-defence-en.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/turkiye-european-defence-en.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Berrin Yeshil</dc:creator>
+      <description>Strengthening European defence capabilities raises a question that goes beyond the investment required from EU Member States: with which partners can Europe develop joint capabilities, expand industrial production and strengthen operational cooperation? Türkiye occupies a distinctive position in this debate.</description>
+      <category>EU</category>
+      <category>Türkiye</category>
+      <category>NATO</category>
+      <category>Security</category>
+      <category>Diplomacy</category>
+    </item>
 
     <item>
       <title>The Metamorphosis of Serbia’s Cognitive Warfare Against Kosovo</title>
@@ -434,6 +448,20 @@
       <category>China</category>
       <category>Security</category>
       <category>Disinformation</category>
+    </item>
+
+    <item>
+      <title>Турция и европейската отбрана: между стратегическата необходимост и институционалните ограничения</title>
+      <link>https://biip-varna.github.io/articles/turkiye-european-defence-bg.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/turkiye-european-defence-bg.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Беррин Йешил</dc:creator>
+      <description>Засилването на европейските отбранителни способности поставя въпроса не само колко средства трябва да инвестират държавите членки, но и с кои партньори Европа може да развива съвместни способности, производство и оперативно сътрудничество. В този контекст Турция заема особено място.</description>
+      <category>EU</category>
+      <category>Türkiye</category>
+      <category>NATO</category>
+      <category>Security</category>
+      <category>Diplomacy</category>
     </item>
 
     <item>
