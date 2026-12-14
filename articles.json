@@ -1119,5 +1119,39 @@
       "eu"
     ],
     "readTime": 8
+  },
+  {
+    "file": "articles/turkiye-european-defence-en.html",
+    "title": "Türkiye and European Defence: Between Strategic Necessity and Institutional Constraints",
+    "desc": "Strengthening European defence capabilities raises a question that goes beyond the investment required from EU Member States: with which partners can Europe develop joint capabilities, expand industrial production and strengthen operational cooperation? Türkiye occupies a distinctive position in this debate.",
+    "author": "Berrin Yeshil",
+    "date": "2026-12-14",
+    "lang": "en",
+    "img": "article images/TurkiyeEU.png",
+    "tags": [
+      "eu",
+      "turkiye",
+      "nato",
+      "security",
+      "diplomacy"
+    ],
+    "readTime": 11
+  },
+  {
+    "file": "articles/turkiye-european-defence-bg.html",
+    "title": "Турция и европейската отбрана: между стратегическата необходимост и институционалните ограничения",
+    "desc": "Засилването на европейските отбранителни способности поставя въпроса не само колко средства трябва да инвестират държавите членки, но и с кои партньори Европа може да развива съвместни способности, производство и оперативно сътрудничество. В този контекст Турция заема особено място.",
+    "author": "Беррин Йешил",
+    "date": "2026-12-14",
+    "lang": "bg",
+    "img": "article images/TurkiyeEU.png",
+    "tags": [
+      "eu",
+      "turkiye",
+      "nato",
+      "security",
+      "diplomacy"
+    ],
+    "readTime": 11
   }
 ]
