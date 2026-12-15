@@ -1153,5 +1153,22 @@
       "diplomacy"
     ],
     "readTime": 11
+  },
+  {
+    "file": "articles/only-we-can-make-that-joke-humour-balkan-identity.html",
+    "title": "Only We Can Make That Joke: Humour and Balkan Identity",
+    "desc": "In the Balkans, even similarity can become politically uncomfortable. Nation-building across territories shaped by shared imperial legacies, and later the dissolution of Yugoslavia, recast the political meaning of cultural affinities.",
+    "author": "Evelina Soukou",
+    "date": "2026-12-15",
+    "lang": "en",
+    "img": "article images/Montenegro-flag.png",
+    "tags": [
+      "balkans",
+      "montenegro",
+      "bulgaria",
+      "culture",
+      "minorities"
+    ],
+    "readTime": 8
   }
 ]
