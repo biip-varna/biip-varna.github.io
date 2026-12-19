@@ -1,5 +1,7 @@
 https://biip-varna.github.io/projects-en.html
 https://biip-varna.github.io/projects.html
+https://biip-varna.github.io/partners-en.html
+https://biip-varna.github.io/partners.html
 https://biip-varna.github.io/about-en.html
 https://biip-varna.github.io/about.html
 https://biip-varna.github.io/africa-en.html
@@ -123,3 +125,5 @@ https://biip-varna.github.io/articles/turkiye-european-defence-en.html
 https://biip-varna.github.io/articles/turkiye-european-defence-bg.html
 https://biip-varna.github.io/articles/only-we-can-make-that-joke-humour-balkan-identity.html
 https://biip-varna.github.io/articles/the-right-to-remain-defenceless.html
+https://biip-varna.github.io/articles/aab-college-memorandum-biip-en.html
+https://biip-varna.github.io/articles/aab-college-memorandum-biip-bg.html

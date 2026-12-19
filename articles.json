@@ -1188,5 +1188,37 @@
       "russia"
     ],
     "readTime": 5
+  },
+  {
+    "file": "articles/aab-college-memorandum-biip-en.html",
+    "title": "AAB College and BIIP Sign a Memorandum of Understanding",
+    "desc": "The Faculty of Public Administration of AAB College and the Bulgarian Institute for International Politics (BIIP) have signed a Memorandum of Understanding on academic and scientific research cooperation.",
+    "author": "BIIP",
+    "date": "2026-12-19",
+    "lang": "en",
+    "img": "article images/biipall.png",
+    "tags": [
+      "partners",
+      "kosovo",
+      "bulgaria",
+      "eu"
+    ],
+    "readTime": 1
+  },
+  {
+    "file": "articles/aab-college-memorandum-biip-bg.html",
+    "title": "Колеж ААБ и БИМП подписаха меморандум за разбирателство",
+    "desc": "Факултетът по публична администрация на Колеж ААБ и Българският институт за международна политика (БИМП) подписаха меморандум за разбирателство за сътрудничество в академичната и научноизследователската дейност.",
+    "author": "БИМП",
+    "date": "2026-12-19",
+    "lang": "bg",
+    "img": "article images/biipall.png",
+    "tags": [
+      "partners",
+      "kosovo",
+      "bulgaria",
+      "eu"
+    ],
+    "readTime": 1
   }
 ]
