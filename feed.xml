@@ -8,13 +8,26 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
       <title>Bulgarian Institute for International Politics</title>
       <link>https://biip-varna.github.io/</link>
     </image>
+
+    <item>
+      <title>AAB College and BIIP Sign a Memorandum of Understanding</title>
+      <link>https://biip-varna.github.io/articles/aab-college-memorandum-biip-en.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/aab-college-memorandum-biip-en.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>BIIP</dc:creator>
+      <description>The Faculty of Public Administration of AAB College and the Bulgarian Institute for International Politics (BIIP) have signed a Memorandum of Understanding on academic and scientific research cooperation.</description>
+      <category>Partners</category>
+      <category>Kosovo</category>
+      <category>Bulgaria</category>
+      <category>EU</category>
+    </item>
 
     <item>
       <title>The Right to Remain Defenceless</title>
@@ -477,6 +490,19 @@
       <category>China</category>
       <category>Security</category>
       <category>Disinformation</category>
+    </item>
+
+    <item>
+      <title>Колеж ААБ и БИМП подписаха меморандум за разбирателство</title>
+      <link>https://biip-varna.github.io/articles/aab-college-memorandum-biip-bg.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/aab-college-memorandum-biip-bg.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>БИМП</dc:creator>
+      <description>Факултетът по публична администрация на Колеж ААБ и Българският институт за международна политика (БИМП) подписаха меморандум за разбирателство за сътрудничество в академичната и научноизследователската дейност.</description>
+      <category>Partners</category>
+      <category>Kosovo</category>
+      <category>Bulgaria</category>
+      <category>EU</category>
     </item>
 
     <item>
