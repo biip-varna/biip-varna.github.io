@@ -8,7 +8,7 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
@@ -17,6 +17,19 @@
     </image>
 
 
+    <item>
+      <title>Who Speaks for Moldova’s Bulgarians? Taraclia between Sofia, Moscow and Chișinău</title>
+      <link>https://biip-varna.github.io/articles/taraclia-who-speaks-for-moldovas-bulgarians.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/taraclia-who-speaks-for-moldovas-bulgarians.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Dr. Dimitar Keranov, MRSSAf, MAkadSA; Will Kingston-Cox</dc:creator>
+      <description>The Bulgarians of Taraclia have spoken clearly on their territorial status, but their views on Moldova’s geopolitical direction take shape in Russian and are represented by no one in Chișinău or Sofia.</description>
+      <category>Moldova</category>
+      <category>Bulgaria</category>
+      <category>EU</category>
+      <category>Russia</category>
+      <category>Minorities</category>
+    </item>
     <item>
       <title>The Right to Remain Defenceless</title>
       <link>https://biip-varna.github.io/articles/the-right-to-remain-defenceless.html</link>

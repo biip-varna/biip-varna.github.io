@@ -7,7 +7,15 @@
     "date": "2026-04-29",
     "lang": "en",
     "img": "article images/biipall.png",
-    "tags": ["bulgaria", "corruption", "governance", "judiciary", "crime", "fatf", "eu"],
+    "tags": [
+      "bulgaria",
+      "corruption",
+      "governance",
+      "judiciary",
+      "crime",
+      "fatf",
+      "eu"
+    ],
     "readTime": 8
   },
   {
@@ -18,7 +26,12 @@
     "date": "2026-04-28",
     "lang": "en",
     "img": "article images/10.png",
-    "tags": ["southafrica", "africa", "democracy", "politics"],
+    "tags": [
+      "southafrica",
+      "africa",
+      "democracy",
+      "politics"
+    ],
     "readTime": 5
   },
   {
@@ -29,7 +42,12 @@
     "date": "2026-04-28",
     "lang": "bg",
     "img": "article images/10.png",
-    "tags": ["southafrica", "africa", "democracy", "politics"],
+    "tags": [
+      "southafrica",
+      "africa",
+      "democracy",
+      "politics"
+    ],
     "readTime": 5
   },
   {
@@ -40,7 +58,12 @@
     "date": "2026-07-12",
     "lang": "en",
     "img": "article images/10.png",
-    "tags": ["southafrica", "africa", "language", "culture"],
+    "tags": [
+      "southafrica",
+      "africa",
+      "language",
+      "culture"
+    ],
     "readTime": 6
   },
   {
@@ -51,7 +74,12 @@
     "date": "2026-07-12",
     "lang": "bg",
     "img": "article images/10.png",
-    "tags": ["southafrica", "africa", "language", "culture"],
+    "tags": [
+      "southafrica",
+      "africa",
+      "language",
+      "culture"
+    ],
     "readTime": 6
   },
   {
@@ -62,7 +90,13 @@
     "date": "2026-03-24",
     "lang": "en",
     "img": "article images/biipall.png",
-    "tags": ["usa", "transatlantic", "nato", "security", "germany"],
+    "tags": [
+      "usa",
+      "transatlantic",
+      "nato",
+      "security",
+      "germany"
+    ],
     "readTime": 4
   },
   {
@@ -1220,5 +1254,22 @@
       "eu"
     ],
     "readTime": 1
+  },
+  {
+    "file": "articles/taraclia-who-speaks-for-moldovas-bulgarians.html",
+    "title": "Who Speaks for Moldova’s Bulgarians? Taraclia between Sofia, Moscow and Chișinău",
+    "desc": "The Bulgarians of Taraclia have spoken clearly on their territorial status, but their views on Moldova’s geopolitical direction take shape in Russian and are represented by no one in Chișinău or Sofia.",
+    "author": "Dr. Dimitar Keranov, MRSSAf, MAkadSA; Will Kingston-Cox",
+    "date": "2026-12-21",
+    "lang": "en",
+    "img": "article images/biipall.png",
+    "tags": [
+      "moldova",
+      "bulgaria",
+      "eu",
+      "russia",
+      "minorities"
+    ],
+    "readTime": 9
   }
 ]
