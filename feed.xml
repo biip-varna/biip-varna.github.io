@@ -8,7 +8,7 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
@@ -17,6 +17,18 @@
     </image>
 
 
+    <item>
+      <title>Is the Festive Season Corruption’s Favourite Season?</title>
+      <link>https://biip-varna.github.io/articles/festive-season-corruption-botswana.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/festive-season-corruption-botswana.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Lincoln Boikanyo Diteko</dc:creator>
+      <description>Lincoln Boikanyo Diteko asks whether the convergence of gift-giving, personal financial pressure, year-end targets and reduced oversight makes the festive season a high-risk time for corruption.</description>
+      <category>Africa</category>
+      <category>Botswana</category>
+      <category>Corruption</category>
+      <category>Governance</category>
+    </item>
     <item>
       <title>Who Speaks for Moldova’s Bulgarians? Taraclia between Sofia, Moscow and Chișinău</title>
       <link>https://biip-varna.github.io/articles/taraclia-who-speaks-for-moldovas-bulgarians.html</link>

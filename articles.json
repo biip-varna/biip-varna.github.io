@@ -1271,5 +1271,21 @@
       "minorities"
     ],
     "readTime": 9
+  },
+  {
+    "file": "articles/festive-season-corruption-botswana.html",
+    "title": "Is the Festive Season Corruption’s Favourite Season?",
+    "desc": "Lincoln Boikanyo Diteko asks whether the convergence of gift-giving, personal financial pressure, year-end targets and reduced oversight makes the festive season a high-risk time for corruption.",
+    "author": "Lincoln Boikanyo Diteko",
+    "date": "2026-12-22",
+    "lang": "en",
+    "img": "article images/biipall.png",
+    "tags": [
+      "africa",
+      "botswana",
+      "corruption",
+      "governance"
+    ],
+    "readTime": 7
   }
 ]
