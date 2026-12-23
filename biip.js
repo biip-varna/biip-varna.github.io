@@ -99,7 +99,7 @@
     'ai': 'ИИ', 'digitaleconomy': 'Дигитална икономика',
     'economy': 'Икономика', 'europeanparliament': 'Европарламент',
     'minorities': 'Малцинства', 'romania': 'Румъния', 'ukraine': 'Украйна',
-    'history': 'История', 'macedonia': 'Северна Македония', 'interview': 'Интервю', 'analysis': 'Анализ',
+    'albania': 'Албания', 'partners': 'Партньори', 'history': 'История', 'macedonia': 'Северна Македония', 'interview': 'Интервю', 'analysis': 'Анализ',
     'kosovo': 'Косово', 'serbia': 'Сърбия', 'transatlantic': 'Трансатлантически отношения',
   };
   var TAG_LABEL_EN = {
@@ -112,7 +112,7 @@
     'ai': 'AI', 'digitaleconomy': 'Digital Economy',
     'economy': 'Economy', 'europeanparliament': 'European Parliament',
     'minorities': 'Minorities', 'romania': 'Romania', 'ukraine': 'Ukraine',
-    'history': 'History', 'macedonia': 'North Macedonia', 'interview': 'Interview', 'analysis': 'Analysis',
+    'albania': 'Albania', 'partners': 'Partners', 'history': 'History', 'macedonia': 'North Macedonia', 'interview': 'Interview', 'analysis': 'Analysis',
     'kosovo': 'Kosovo', 'serbia': 'Serbia', 'transatlantic': 'Transatlantic Relations',
   };
 

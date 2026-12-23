@@ -1443,5 +1443,35 @@
       "history"
     ],
     "readTime": 2
+  },
+  {
+    "file": "articles/argumentum-biip-memorandum.html",
+    "title": "Argumentum Signs Memorandum of Cooperation with Bulgarian Institute for International Politics (BIIP)",
+    "desc": "A new partnership for the exchange of expertise, the development of analysis and the strengthening of regional dialogue.",
+    "author": "Argumentum",
+    "date": "2026-12-23",
+    "lang": "en",
+    "img": "article images/argumentum-biip-memorandum.jpg",
+    "tags": [
+      "partners",
+      "albania",
+      "bulgaria"
+    ],
+    "readTime": 2
+  },
+  {
+    "file": "articles/argumentum-biip-memorandum-bg.html",
+    "title": "Argumentum подписа меморандум за сътрудничество с Българския институт за международна политика (БИМП)",
+    "desc": "Ново партньорство за обмен на експертиза, разработване на анализи и укрепване на регионалния диалог.",
+    "author": "Argumentum",
+    "date": "2026-12-23",
+    "lang": "bg",
+    "img": "article images/argumentum-biip-memorandum.jpg",
+    "tags": [
+      "partners",
+      "albania",
+      "bulgaria"
+    ],
+    "readTime": 2
   }
 ]
