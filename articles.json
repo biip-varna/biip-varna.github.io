@@ -1367,5 +1367,51 @@
       "security"
     ],
     "readTime": 3
+  },
+  {
+    "file": "articles/kosovo-myth-of-european-stagnation.html",
+    "title": "Kosovo and the Myth of European Stagnation",
+    "desc": "A comparative assessment of reforms, strategic orientation and political obstacles in the accession process",
+    "author": "Dr. Gurakuç Kuçi",
+    "date": "2026-12-23",
+    "lang": "en",
+    "img": "article images/kosovo-myth-of-european-stagnation.png",
+    "tags": [
+      "kosovo",
+      "eu",
+      "analysis"
+    ],
+    "readTime": 7
+  },
+  {
+    "file": "articles/eu-reports-challenge-marta-kos-assessment-of-kosovo.html",
+    "title": "The EU’s Own Reports Challenge Marta Kos’s Assessment of Kosovo",
+    "desc": "Kosovo has made progress in 21 of the 31 comparable chapters of European integration, leads the Western Balkans in terms of electoral credibility and in the Law and Order Index, has achieved 100% alignment with the EU’s foreign and security policy, and even outperforms EU Member States on certain security indicators.",
+    "author": "Dr. Gurakuç Kuçi",
+    "date": "2026-12-23",
+    "lang": "en",
+    "img": "article images/biipall.png",
+    "tags": [
+      "kosovo",
+      "eu",
+      "analysis"
+    ],
+    "readTime": 5
+  },
+  {
+    "file": "articles/keranov-bulgarian-policy-towards-moldova-bg.html",
+    "title": "Д-р Димитър Керанов: Българската политика към Република Молдова трябва да е последователна и ангажирана",
+    "desc": "Интервю с базирания в Кишинев български политолог за геополитическите сценарии пред бъдещето на Република Молдова и тяхното значение за България и българите",
+    "author": "Владимир Митев",
+    "date": "2026-12-21",
+    "lang": "bg",
+    "img": "article images/keranov-moldova-interview.jpg",
+    "tags": [
+      "moldova",
+      "bulgaria",
+      "eu",
+      "interview"
+    ],
+    "readTime": 15
   }
 ]
