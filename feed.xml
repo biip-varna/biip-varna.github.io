@@ -8,7 +8,7 @@
     <copyright>Bulgarian Institute for International Politics (BIIP)</copyright>
     <managingEditor>biip@mailfence.com (Bulgarian Institute for International Politics)</managingEditor>
     <webMaster>biip@mailfence.com (BIIP)</webMaster>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://biip-varna.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://biip-varna.github.io/logo.png</url>
@@ -17,6 +17,17 @@
     </image>
 
 
+    <item>
+      <title>2027 Geopolitical Outlook: A Joint Kosovar–Bulgarian Strategic Assessment</title>
+      <link>https://biip-varna.github.io/articles/2027-geopolitical-outlook-en.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/2027-geopolitical-outlook-en.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Dr. Arben Fetoshi; Dr. Dimitar Keranov; Dr. Gurakuç Kuçi; Dr. Beatrice Pecchiari</dc:creator>
+      <description>The first joint strategic assessment of the Octopus Institute and BIIP: the developments most likely to shape European security in 2027, with particular attention to Southeast Europe. Executive summary and full PDF.</description>
+      <category>Security</category>
+      <category>EU</category>
+      <category>Balkans</category>
+    </item>
     <item>
       <title>Is the Festive Season Corruption’s Favourite Season?</title>
       <link>https://biip-varna.github.io/articles/festive-season-corruption-botswana.html</link>
@@ -518,6 +529,17 @@
     </item>
 
 
+    <item>
+      <title>Геополитически перспективи 2027: съвместна косовско-българска стратегическа оценка</title>
+      <link>https://biip-varna.github.io/articles/2027-geopolitical-outlook-bg.html</link>
+      <guid isPermaLink="true">https://biip-varna.github.io/articles/2027-geopolitical-outlook-bg.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Д-р Арбен Фетоши; Д-р Димитър Керанов; Д-р Гуракуч Кучи; Д-р Беатриче Пекиари</dc:creator>
+      <description>Първата съвместна стратегическа оценка на Института „Октопус“ и БИМП: процесите, които най-вероятно ще определят европейската сигурност през 2027 г., с особено внимание към Югоизточна Европа. Резюме на български и пълен текст в PDF на английски.</description>
+      <category>Сигурност</category>
+      <category>ЕС</category>
+      <category>Балкани</category>
+    </item>
     <item>
       <title>Турция и европейската отбрана: между стратегическата необходимост и институционалните ограничения</title>
       <link>https://biip-varna.github.io/articles/turkiye-european-defence-bg.html</link>

@@ -99,6 +99,7 @@
     'ai': 'ИИ', 'digitaleconomy': 'Дигитална икономика',
     'economy': 'Икономика', 'europeanparliament': 'Европарламент',
     'minorities': 'Малцинства', 'romania': 'Румъния', 'ukraine': 'Украйна',
+    'kosovo': 'Косово', 'serbia': 'Сърбия', 'transatlantic': 'Трансатлантически отношения',
   };
   var TAG_LABEL_EN = {
     'bulgaria': 'Bulgaria', 'moldova': 'Moldova', 'russia': 'Russia',
@@ -110,6 +111,7 @@
     'ai': 'AI', 'digitaleconomy': 'Digital Economy',
     'economy': 'Economy', 'europeanparliament': 'European Parliament',
     'minorities': 'Minorities', 'romania': 'Romania', 'ukraine': 'Ukraine',
+    'kosovo': 'Kosovo', 'serbia': 'Serbia', 'transatlantic': 'Transatlantic Relations',
   };
 
   /* ── Expert tag codes → labels (mirrors TAG_LABEL in listing pages) ── */
@@ -1051,6 +1053,7 @@
   function initAuthorCard() {
     var article = document.querySelector('article');
     if (!article || !ARTICLES) return;
+    if (article.dataset.noAuthorCard) return; // joint publications list all authors themselves
     var lang    = getLang();
     var file    = window.location.pathname.split('/').pop();
     var current = ARTICLES.find(function(a) { return a.file.split('/').pop() === file; });
@@ -1275,11 +1278,24 @@
     try { initInstallBanner(); }     catch(e) { console.warn('installBanner:', e); }
   }
 
+  /* ── FEATURE: Flagship publication bar (every page except those already showing it) ── */
+  function initOutlookBar() {
+    if (Date.now() > new Date('2027-02-01T00:00:00Z').getTime()) return; // stops showing by itself
+    if (document.querySelector('.outlook-hero')) return;
+    var nav = document.querySelector('nav');
+    if (!nav) return;
+    var en = getLang() !== 'bg';
+    nav.insertAdjacentHTML('afterend',
+      '<a class="outlook-bar no-print" href="' + getPrefix() + 'articles/2027-geopolitical-outlook-' + (en ? 'en' : 'bg') + '.html">' +
+      '<strong>' + (en ? 'New: 2027 Geopolitical Outlook' : 'Ново: Геополитически перспективи 2027') + '</strong><span>' + (en ? 'Read and download' : 'Прочетете и изтеглете') + ' →</span></a>');
+  }
+
   function init() {
     // Register these immediately — no articles.json dependency
     try { initViewAllButton(); }  catch(e) {}
     try { initSurpriseButton(); } catch(e) {}
     try { initPdfButton(); }      catch(e) {}
+    try { initOutlookBar(); }     catch(e) {}
     // Load articles.json first, then run all features
     fetch(getPrefix() + 'articles.json')
       .then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); })

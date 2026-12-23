@@ -72,6 +72,9 @@ self.addEventListener('fetch', function(event) {
   // Skip non-GET requests
   if (event.request.method !== 'GET') return;
 
+  // PDFs always come from the network, so a corrected file is never served stale
+  if (/\.pdf$/i.test(url.pathname)) return;
+
   var isHTML = event.request.headers.get('Accept') &&
                event.request.headers.get('Accept').indexOf('text/html') !== -1;
 
