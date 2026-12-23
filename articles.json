@@ -1413,5 +1413,35 @@
       "interview"
     ],
     "readTime": 15
+  },
+  {
+    "file": "articles/tajnite-ubistva-na-titovata-udba.html",
+    "title": "Тајните убиства на Титовата УДБА",
+    "desc": "Некој беше рекол дека УДБА е единствената сериозна институција создадена од Србите. Се разбира, тоа не е точно. Ние сме создатели на немалку добри нешта, а што се однесува до УДБА, таа е производ…",
+    "author": "Драгомир Анѓелковиќ / БГНЕС",
+    "date": "2026-12-20",
+    "lang": "bg",
+    "img": "article images/biipall.png",
+    "tags": [
+      "serbia",
+      "balkans",
+      "history"
+    ],
+    "readTime": 6
+  },
+  {
+    "file": "articles/makedonskite-bugari-zhrtvi-na-istata-politika.html",
+    "title": "Македонските Бугари – жртви на истата политика во ново руво",
+    "desc": "Денес сме сведоци на повторна појава на длабок отпор кон македонските Бугари – нивно непризнавање, маргинализација, па дури и прогон од страна на државата и делови од општеството. Гледаме како се…",
+    "author": "Тодор Вангелов",
+    "date": "2025-06-11",
+    "lang": "bg",
+    "img": "article images/biipall.png",
+    "tags": [
+      "macedonia",
+      "minorities",
+      "history"
+    ],
+    "readTime": 2
   }
 ]
