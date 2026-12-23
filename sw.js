@@ -5,14 +5,14 @@
    Provides offline fallback for homepage and key pages.
    ================================================================ */
 
-var CACHE_VERSION = 'biip-v91';
+var CACHE_VERSION = 'biip-v92';
 var STATIC_CACHE  = CACHE_VERSION + '-static';
 var PAGES_CACHE   = CACHE_VERSION + '-pages';
 
 /* Static assets to pre-cache on install */
 var PRECACHE_ASSETS = [
-  '/style.css?v=20',
-  '/biip.js?v=20',
+  '/style.css?v=21',
+  '/biip.js?v=21',
   '/logo.png',
   '/favicon.ico',
   '/articles.json',
