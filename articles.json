@@ -1287,5 +1287,51 @@
       "governance"
     ],
     "readTime": 7
+  },
+  {
+    "file": "articles/2027-geopolitical-outlook-en.html",
+    "title": "2027 Geopolitical Outlook: A Joint Kosovar–Bulgarian Strategic Assessment",
+    "desc": "The first joint strategic assessment of the Octopus Institute and BIIP: the developments most likely to shape European security in 2027, with particular attention to Southeast Europe. Executive summary and full PDF.",
+    "author": "Dr. Arben Fetoshi; Dr. Dimitar Keranov; Dr. Gurakuç Kuçi; Dr. Beatrice Pecchiari",
+    "date": "2026-12-23",
+    "lang": "en",
+    "img": "article images/2027-geopolitical-outlook.png",
+    "tags": [
+      "eu",
+      "security",
+      "nato",
+      "russia",
+      "ukraine",
+      "balkans",
+      "kosovo",
+      "serbia",
+      "bulgaria",
+      "transatlantic",
+      "partners"
+    ],
+    "readTime": 2
+  },
+  {
+    "file": "articles/2027-geopolitical-outlook-bg.html",
+    "title": "Геополитически перспективи 2027: съвместна косовско-българска стратегическа оценка",
+    "desc": "Първата съвместна стратегическа оценка на Института „Октопус“ и БИМП: процесите, които най-вероятно ще определят европейската сигурност през 2027 г., с особено внимание към Югоизточна Европа. Резюме на български и пълен текст в PDF на английски.",
+    "author": "Д-р Арбен Фетоши; Д-р Димитър Керанов; Д-р Гуракуч Кучи; Д-р Беатриче Пекиари",
+    "date": "2026-12-23",
+    "lang": "bg",
+    "img": "article images/2027-geopolitical-outlook.png",
+    "tags": [
+      "eu",
+      "security",
+      "nato",
+      "russia",
+      "ukraine",
+      "balkans",
+      "kosovo",
+      "serbia",
+      "bulgaria",
+      "transatlantic",
+      "partners"
+    ],
+    "readTime": 2
   }
 ]
