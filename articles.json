@@ -1333,5 +1333,39 @@
       "partners"
     ],
     "readTime": 2
+  },
+  {
+    "file": "articles/press-release-2027-geopolitical-outlook-en.html",
+    "title": "First Joint Kosovar–Bulgarian Outlook Expects Protracted Russian Pressure on Europe and Fragile Stability in the Western Balkans in 2027",
+    "desc": "The Octopus Institute and the Bulgarian Institute for International Politics (BIIP) publish the 2027 Geopolitical Outlook, their first joint strategic assessment and the first in a planned annual series on European security.",
+    "author": "BIIP Media & Press Team",
+    "date": "2026-12-23",
+    "lang": "en",
+    "img": "article images/2027-geopolitical-outlook.png",
+    "tags": [
+      "partners",
+      "kosovo",
+      "bulgaria",
+      "eu",
+      "security"
+    ],
+    "readTime": 3
+  },
+  {
+    "file": "articles/press-release-2027-geopolitical-outlook-bg.html",
+    "title": "Първата съвместна косовско-българска прогноза: продължителен руски натиск върху Европа и крехка стабилност в Западните Балкани през 2027 г.",
+    "desc": "Институтът „Октопус“ и Българският институт за международна политика (БИМП) публикуват „Геополитически перспективи 2027“ – първата си съвместна стратегическа оценка и първото издание от планирана ежегодна поредица за европейската сигурност.",
+    "author": "Екип „Медии и преса“ на БИМП",
+    "date": "2026-12-23",
+    "lang": "bg",
+    "img": "article images/2027-geopolitical-outlook.png",
+    "tags": [
+      "partners",
+      "kosovo",
+      "bulgaria",
+      "eu",
+      "security"
+    ],
+    "readTime": 3
   }
 ]
