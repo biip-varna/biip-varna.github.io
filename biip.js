@@ -1320,3 +1320,24 @@
   }
 
 })();
+
+/* Christmas decoration: lights and light snow. Switches itself off after 6 January 2027. */
+(function () {
+  if (new Date() >= new Date(2027, 0, 7)) return;
+  function init() {
+    var box = document.createElement('div');
+    box.className = 'xmas no-print';
+    box.setAttribute('aria-hidden', 'true');
+    var html = '<div class="xmas-lights">';
+    for (var i = 0; i < 60; i++) html += '<i></i>';
+    html += '</div>';
+    for (var j = 0; j < 14; j++) {
+      html += '<b style="left:' + ((j * 7.3 + 2) % 98) + '%;animation-duration:' + (12 + (j * 5) % 11) +
+        's;animation-delay:-' + ((j * 37) % 23) + 's;font-size:' + (10 + (j * 3) % 9) + 'px">\u2744</b>';
+    }
+    box.innerHTML = html;
+    document.body.appendChild(box);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

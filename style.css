@@ -1547,3 +1547,16 @@ button:focus-visible,
   .outlook-cover { width: 150px; }
 }
 @media print { .outlook-bar, .outlook-actions { display: none; } }
+
+/* Christmas decoration (added by biip.js) */
+.xmas { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 9000; }
+.xmas-lights { display: flex; justify-content: space-between; gap: 14px; overflow: hidden; height: 16px; border-top: 2px solid #2f5d3a; }
+.xmas-lights i { flex: 0 0 7px; height: 10px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; background: #d63a32; animation: xmas-glow 2.4s ease-in-out infinite; }
+.xmas-lights i:nth-child(4n+2) { background: #e8a81c; animation-delay: -.6s; }
+.xmas-lights i:nth-child(4n+3) { background: #2e8b57; animation-delay: -1.2s; }
+.xmas-lights i:nth-child(4n) { background: #2a6fd6; animation-delay: -1.8s; }
+.xmas b { position: absolute; top: -20px; font-weight: 400; color: #9cc3ea; opacity: .75; animation: xmas-fall linear infinite; }
+@keyframes xmas-glow { 50% { opacity: .35; } }
+@keyframes xmas-fall { to { transform: translate(30px, calc(100vh + 40px)) rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .xmas b { display: none; } .xmas-lights i { animation: none; } }
+@media print { .xmas { display: none; } }
